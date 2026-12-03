@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">有期</string>
+    <string name="widget_name">有期 · 倒数日</string>
+    <string name="widget_desc">桌面显示最近的倒数日与待办</string>
+</resources>

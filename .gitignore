@@ -1,0 +1,27 @@
+# ===== 签名密钥与密码（绝对不能提交）=====
+*.jks
+*.keystore
+keystore.properties
+local.properties
+signing.properties
+
+# ===== 构建产物 =====
+**/build/
+**/.gradle/
+**/outputs/
+*.apk
+*.aab
+*.dex
+
+# ===== IDE / 系统文件 =====
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ===== 日志与临时文件 =====
+*.log
+*.hprof
+*.tmp
+.captures/
