@@ -7,11 +7,11 @@ def ksFile = rootProject.file('keystore.properties')
 if (ksFile.exists()) { ksFile.withReader('UTF-8') { ksProps.load(it) } }
 
 android {
-    namespace 'com.workbuddy.countdown'
+    namespace 'com.youqi.countdown'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'com.workbuddy.countdown'
+        applicationId 'com.youqi.countdown'
         minSdk 24
         targetSdk 34
         versionCode 1

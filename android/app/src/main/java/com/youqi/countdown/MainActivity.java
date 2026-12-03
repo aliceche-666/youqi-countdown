@@ -1,4 +1,4 @@
-package com.workbuddy.countdown;
+package com.youqi.countdown;
 
 import android.Manifest;
 import android.annotation.SuppressLint;

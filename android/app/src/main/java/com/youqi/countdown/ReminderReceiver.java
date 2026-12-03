@@ -1,4 +1,4 @@
-package com.workbuddy.countdown;
+package com.youqi.countdown;
 
 import android.app.Notification;
 import android.app.NotificationChannel;
@@ -12,8 +12,8 @@ import android.os.Build;
 public class ReminderReceiver extends BroadcastReceiver {
 
     public static final String CHANNEL_ID = "countdown_reminder";
-    public static final String ACTION_REMIND = "com.workbuddy.countdown.REMIND";
-    public static final String ACTION_CLEAR_NOTIFS = "com.workbuddy.countdown.CLEAR_NOTIFS";
+    public static final String ACTION_REMIND = "com.youqi.countdown.REMIND";
+    public static final String ACTION_CLEAR_NOTIFS = "com.youqi.countdown.CLEAR_NOTIFS";
     public static final String EXTRA_TITLE = "title";
     public static final String EXTRA_TEXT = "text";
     public static final String EXTRA_ID = "rid";
